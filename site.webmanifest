@@ -1,0 +1,27 @@
+{
+  "name": "SONIX IPTV",
+  "short_name": "SONIX",
+  "description": "Watch over 55,000 live channels and 200,000 on-demand titles in up to 8K. Try SONIX IPTV today and get started in minutes. Start your free 24-hour trial today.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#08080a",
+  "theme_color": "#4361ee",
+  "icons": [
+    {
+      "src": "assets/favicon-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/favicon-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
